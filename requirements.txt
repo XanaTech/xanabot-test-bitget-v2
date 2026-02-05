@@ -1,0 +1,3 @@
+
+# Dependencia única necesaria para el funcionamiento del bot
+requests
